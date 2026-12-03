@@ -34,8 +34,8 @@ require __DIR__ . '/src/ZatcaTlvQr.php';
 use Ofook\Zatca\ZatcaTlvQr;
 
 $qrBase64 = ZatcaTlvQr::encodeInvoice(
-    sellerName: 'مؤسسة الصروح الراقية للمقاولات العامة',
-    vatNumber: '310815261300003',
+    sellerName: 'مؤسسة مثال للتجارة السعودية',
+    vatNumber: '300000000000003',
     timestampIso: '2026-11-30T14:30:00Z',
     invoiceTotal: '1150.00',
     vatTotal: '150.00',
