@@ -14,8 +14,8 @@ function assertTrue(bool $condition, string $message): void
     }
 }
 
-$seller = 'مؤسسة الصروح الراقية للمقاولات العامة';
-$vat = '310815261300003';
+$seller = 'مؤسسة مثال للتجارة السعودية';
+$vat = '300000000000003';
 $ts = '2026-11-30T14:30:00Z';
 $total = '1150.00';
 $vatAmt = '150.00';
